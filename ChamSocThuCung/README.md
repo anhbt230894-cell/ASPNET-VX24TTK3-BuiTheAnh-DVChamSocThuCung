@@ -1,3 +1,4 @@
+# ASPNET-VX24TTK3-BuiTheAnh-DVChamSocThuCung
 # Patie · Đặt dịch vụ chăm sóc thú cưng tại nhà
 
 Ứng dụng web quản lý yêu cầu chăm sóc thú cưng tại địa chỉ của khách hàng, được xây dựng bằng ASP.NET Core MVC trên .NET 10. Giao diện sử dụng tiếng Việt; khu vực quản trị có thanh điều hướng bên trái.
