@@ -1,0 +1,36 @@
+@model BookingListVM
+@{
+    ViewData["Title"] = "Đơn đặt lịch";
+}
+<div class="page-heading">
+    <div><p class="eyebrow">ĐIỀU PHỐI DỊCH VỤ</p><h1>Đơn đặt lịch</h1><p>Xác nhận đơn, phân công nhân viên và theo dõi tiến độ.</p></div>
+</div>
+<partial name="_BookingFilter" model="Model" />
+@if (Model.Orders.Items.Count == 0)
+{
+    <div class="empty-state"><h2>Chưa có đơn đặt lịch phù hợp</h2><p>Thử chọn trạng thái khác để xem thêm đơn.</p></div>
+}
+else
+{
+    <div class="table-panel table-responsive" tabindex="0" role="region" aria-label="Đơn đặt lịch">
+        <table class="table align-middle">
+            <thead><tr><th scope="col">Mã đơn</th><th scope="col">Khách hàng</th><th scope="col">Giờ hẹn</th><th scope="col">Nhân viên</th><th scope="col">Tổng tiền</th><th scope="col">Trạng thái</th><th scope="col"><span class="visually-hidden">Thao tác</span></th></tr></thead>
+            <tbody>
+                @foreach (var order in Model.Orders.Items)
+                {
+                    <tr>
+                        <th scope="row">#@order.Id</th>
+                        <td><strong>@order.Customer</strong><small class="table-subtext">@order.Pet</small></td>
+                        <td class="text-nowrap">@BookingTime.Display(order.Appointment)</td>
+                        <td>@(order.Staff ?? "Chưa phân công")</td>
+                        <td class="text-nowrap">@UiText.Money(order.Total)</td>
+                        <td><partial name="_BookingStatus" model="order.Status" /></td>
+                        <td><a class="btn btn-soft btn-sm text-nowrap" asp-action="Details" asp-route-id="@order.Id">Chi tiết</a></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <partial name="_Pagination" model="Model.Orders.Pagination" />
+}
+

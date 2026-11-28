@@ -1,0 +1,14 @@
+@model BookingListVM
+<form method="get" class="filter-form">
+    <div>
+        <label class="form-label" for="trangThai">Trạng thái</label>
+        <select class="form-select" id="trangThai" name="trangThai">
+            <option value="">Tất cả trạng thái</option>
+            @foreach (var status in Enum.GetValues<TrangThaiDon>())
+            {
+                <option value="@((byte)status)" selected="@(Model.Status == status)">@UiText.Status(status)</option>
+            }
+        </select>
+    </div>
+    <button type="submit" class="btn btn-soft">Lọc đơn</button>
+</form>

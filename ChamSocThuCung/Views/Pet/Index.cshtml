@@ -1,0 +1,40 @@
+@model PagedList<PetItem>
+@{
+    ViewData["Title"] = "Thú cưng của tôi";
+}
+<section class="site-wrap content-section">
+    <div class="page-heading">
+        <div><p class="eyebrow"><partial name="_Icon" model='@("paw")' /> HỒ SƠ THÚ CƯNG</p><h1>Thú cưng của tôi</h1><p>Lưu thông tin để chọn thú cưng nhanh khi đặt lịch.</p></div>
+        <a class="btn btn-patie" asp-action="Create">+ Thêm thú cưng</a>
+    </div>
+    @if (Model.Items.Count == 0)
+    {
+        <div class="empty-state"><h2>Bạn chưa thêm thú cưng</h2><p>Thêm thú cưng đầu tiên để bắt đầu đặt lịch.</p></div>
+    }
+    else
+    {
+        <div class="pet-grid">
+            @foreach (var pet in Model.Items)
+            {
+                <article class="panel pet-card">
+                    <span class="pet-icon"><partial name="_Icon" model='@("paw")' /></span>
+                    <h2>@pet.Name</h2>
+                    <p class="muted">@pet.Type @(!string.IsNullOrEmpty(pet.Breed) ? $"· {pet.Breed}" : "")</p>
+                    @if (pet.Age.HasValue || pet.Weight.HasValue)
+                    {
+                        <p>@(pet.Age is { } age ? $"{age} tuổi" : "") @(pet.Age.HasValue && pet.Weight.HasValue ? "·" : "") @(pet.Weight is { } weight ? $"{weight:0.##} kg" : "")</p>
+                    }
+                    @if (!string.IsNullOrEmpty(pet.Notes))
+                    {
+                        <p class="muted">@pet.Notes</p>
+                    }
+                    <div class="table-actions mt-auto">
+                        <a class="btn btn-soft btn-sm" asp-action="Edit" asp-route-id="@pet.Id">Sửa hồ sơ</a>
+                        <form asp-action="Delete" asp-route-id="@pet.Id" method="post" data-confirm="Bạn muốn xóa thú cưng này khỏi hồ sơ?"><button class="btn btn-danger-soft btn-sm" type="submit">Xóa</button></form>
+                    </div>
+                </article>
+            }
+        </div>
+        <partial name="_Pagination" model="Model.Pagination" />
+    }
+</section>

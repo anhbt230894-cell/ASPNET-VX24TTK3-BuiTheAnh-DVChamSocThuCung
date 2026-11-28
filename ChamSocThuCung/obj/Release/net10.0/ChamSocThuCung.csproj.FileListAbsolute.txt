@@ -1,0 +1,253 @@
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\appsettings.Development.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\appsettings.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ChamSocThuCung.staticwebassets.runtime.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ChamSocThuCung.staticwebassets.endpoints.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ChamSocThuCung.exe
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ChamSocThuCung.deps.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ChamSocThuCung.runtimeconfig.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ChamSocThuCung.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ChamSocThuCung.pdb
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Azure.Core.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Azure.Identity.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\BCrypt-Net-Next.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Humanizer.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.Build.Framework.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.CodeAnalysis.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.Data.SqlClient.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.Identity.Client.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.SqlServer.Server.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Mono.TextTemplating.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\Newtonsoft.Json.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.ClientModel.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.CodeDom.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.Composition.AttributedModel.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.Composition.Convention.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.Composition.Hosting.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.Composition.Runtime.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.Composition.TypedParts.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.Configuration.ConfigurationManager.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.Memory.Data.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.Security.Cryptography.Pkcs.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\bin\Release\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.csproj.AssemblyReference.cache
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\rpswa.dswa.cache.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.GeneratedMSBuildEditorConfig.editorconfig
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.AssemblyInfoInputs.cache
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.AssemblyInfo.cs
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.csproj.CoreCompileInputs.cache
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.MvcApplicationPartsAssemblyInfo.cache
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.RazorAssemblyInfo.cache
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.RazorAssemblyInfo.cs
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\rjimswa.dswa.cache.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\rjsmrazor.dswa.cache.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\rjsmcshtml.dswa.cache.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\scopedcss\bundle\ChamSocThuCung.styles.css
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\vx38rc49hj-{0}-xsguyirkom-xsguyirkom.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\a5d2ic0c1o-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\gvy2x8x4ma-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\8qiesoi9h3-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\dkl1cjusza-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\xj90ofb974-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\xzym61jupv-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\2u1r9hdgva-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\iyp56oig38-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\6yio93g03j-{0}-ub07r2b239-ub07r2b239.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\47y55apzjr-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\4gbqnyfi19-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\9m9lu6f56b-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\lrpovv0l6y-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\byprgytjff-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\w677d48zsr-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\lymm8d6t8m-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\00oxdhu5wf-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\8r8wg3yyie-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\8d2ml3yxfs-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\btsfqvezen-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\j4jx04qrz6-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\dpsisgbg8m-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\zvfievzdwr-{0}-06098lyss8-06098lyss8.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\rvcwg6pns9-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\u81zup01yd-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\cf0golzrpx-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\je945xnk6y-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\jydsxg1dpu-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\bmjafi6fh0-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\kvmmokl7g2-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\rjs3u0e87h-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\m1poxkwtrw-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\m50ntguyjh-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\q3or5lbky6-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\77yb0btyc8-{0}-493y06b0oq-493y06b0oq.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\fzg6nq2ixg-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\p9k3s6ww1b-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\7dfouulmno-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\fbg7vlxoig-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\i0o94p16n4-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\x0a3tndlum-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\67eqim1ane-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\2qk2jiew01-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\d7kl7fqmbg-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\staticwebassets.build.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\staticwebassets.build.json.cache
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\staticwebassets.development.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\staticwebassets.build.endpoints.json
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\swae.build.ex.cache
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocT.C14E2992.Up2Date
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\refint\ChamSocThuCung.dll
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.pdb
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ChamSocThuCung.genruntimeconfig.cache
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\ref\ChamSocThuCung.dll
+C:\Users\duong\AppData\Local\Temp\patie-final-6f8094\appsettings.Development.json
+C:\Users\duong\AppData\Local\Temp\patie-final-6f8094\appsettings.json
+C:\Users\duong\AppData\Local\Temp\patie-final-6f8094\ChamSocThuCung.staticwebassets.runtime.json
+C:\Users\duong\AppData\Local\Temp\patie-final-6f8094\ChamSocThuCung.staticwebassets.endpoints.json
+C:\Users\duong\AppData\Local\Temp\patie-final-6f8094\ChamSocThuCung.exe
+C:\Users\duong\AppData\Local\Temp\patie-final-6f8094\ChamSocThuCung.deps.json
+C:\Users\duong\AppData\Local\Temp\patie-final-6f8094\ChamSocThuCung.runtimeconfig.json
+C:\Users\duong\AppData\Local\Temp\patie-final-6f8094\ChamSocThuCung.dll
+C:\Users\duong\AppData\Local\Temp\patie-final-6f8094\ChamSocThuCung.pdb
+C:\Users\duong\AppData\Local\Temp\patie-acceptance-93c8d1\appsettings.Development.json
+C:\Users\duong\AppData\Local\Temp\patie-acceptance-93c8d1\appsettings.json
+C:\Users\duong\AppData\Local\Temp\patie-acceptance-93c8d1\ChamSocThuCung.staticwebassets.runtime.json
+C:\Users\duong\AppData\Local\Temp\patie-acceptance-93c8d1\ChamSocThuCung.staticwebassets.endpoints.json
+C:\Users\duong\AppData\Local\Temp\patie-acceptance-93c8d1\ChamSocThuCung.exe
+C:\Users\duong\AppData\Local\Temp\patie-acceptance-93c8d1\ChamSocThuCung.deps.json
+C:\Users\duong\AppData\Local\Temp\patie-acceptance-93c8d1\ChamSocThuCung.runtimeconfig.json
+C:\Users\duong\AppData\Local\Temp\patie-acceptance-93c8d1\ChamSocThuCung.dll
+C:\Users\duong\AppData\Local\Temp\patie-acceptance-93c8d1\ChamSocThuCung.pdb
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\2d7kfet87y-{0}-4b5aq1pg29-4b5aq1pg29.gz
+C:\Users\duong\AppData\Local\Temp\patie-statistics-build\appsettings.Development.json
+C:\Users\duong\AppData\Local\Temp\patie-statistics-build\appsettings.json
+C:\Users\duong\AppData\Local\Temp\patie-statistics-build\ChamSocThuCung.staticwebassets.runtime.json
+C:\Users\duong\AppData\Local\Temp\patie-statistics-build\ChamSocThuCung.staticwebassets.endpoints.json
+C:\Users\duong\AppData\Local\Temp\patie-statistics-build\ChamSocThuCung.exe
+C:\Users\duong\AppData\Local\Temp\patie-statistics-build\ChamSocThuCung.deps.json
+C:\Users\duong\AppData\Local\Temp\patie-statistics-build\ChamSocThuCung.runtimeconfig.json
+C:\Users\duong\AppData\Local\Temp\patie-statistics-build\ChamSocThuCung.dll
+C:\Users\duong\AppData\Local\Temp\patie-statistics-build\ChamSocThuCung.pdb
+C:\Users\duong\AppData\Local\Temp\patie-layout-build-12c6af\appsettings.Development.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-build-12c6af\appsettings.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-build-12c6af\ChamSocThuCung.staticwebassets.runtime.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-build-12c6af\ChamSocThuCung.staticwebassets.endpoints.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-build-12c6af\ChamSocThuCung.exe
+C:\Users\duong\AppData\Local\Temp\patie-layout-build-12c6af\ChamSocThuCung.deps.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-build-12c6af\ChamSocThuCung.runtimeconfig.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-build-12c6af\ChamSocThuCung.dll
+C:\Users\duong\AppData\Local\Temp\patie-layout-build-12c6af\ChamSocThuCung.pdb
+C:\Users\duong\AppData\Local\Temp\patie-layout-final-12c6af\appsettings.Development.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-final-12c6af\appsettings.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-final-12c6af\ChamSocThuCung.staticwebassets.runtime.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-final-12c6af\ChamSocThuCung.staticwebassets.endpoints.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-final-12c6af\ChamSocThuCung.exe
+C:\Users\duong\AppData\Local\Temp\patie-layout-final-12c6af\ChamSocThuCung.deps.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-final-12c6af\ChamSocThuCung.runtimeconfig.json
+C:\Users\duong\AppData\Local\Temp\patie-layout-final-12c6af\ChamSocThuCung.dll
+C:\Users\duong\AppData\Local\Temp\patie-layout-final-12c6af\ChamSocThuCung.pdb
+D:\SUPPORT_FULL\ASP.NET MVC Thu_cung\ChamSocThuCung\ChamSocThuCung\obj\Release\net10.0\compressed\uahjk1o73z-{0}-u0db91vown-u0db91vown.gz

@@ -1,0 +1,74 @@
+@model StatisticsVM
+@{
+    ViewData["Title"] = "Thống kê";
+    var total = Model.TotalBookings;
+}
+<div class="page-heading">
+    <div>
+        <p class="eyebrow">TỔNG QUAN</p>
+        <h1>Thống kê hoạt động</h1>
+        <p>Theo dõi số lượng đơn và doanh thu theo ngày hẹn, tính theo giờ Việt Nam.</p>
+    </div>
+</div>
+
+<form asp-action="Index" method="get" class="filter-form">
+    <div>
+        <label class="form-label" for="period">Khoảng thời gian</label>
+        <select class="form-select" id="period" name="period">
+            <option value="All" selected="@(Model.Period == StatisticsPeriod.All)">Tất cả thời gian</option>
+            <option value="Today" selected="@(Model.Period == StatisticsPeriod.Today)">Hôm nay</option>
+            <option value="ThisMonth" selected="@(Model.Period == StatisticsPeriod.ThisMonth)">Tháng này</option>
+        </select>
+    </div>
+    <button type="submit" class="btn btn-soft">Áp dụng</button>
+</form>
+
+<div class="statistics-grid">
+    <section class="panel statistics-card">
+        <span class="statistics-icon" aria-hidden="true"><partial name="_Icon" model='@("calendar")' /></span>
+        <h2>Tổng đơn đặt lịch</h2>
+        <strong>@total.ToString("N0")</strong>
+    </section>
+    <section class="panel statistics-card">
+        <span class="statistics-icon" aria-hidden="true"><partial name="_Icon" model='@("check")' /></span>
+        <h2>Đơn đã hoàn thành</h2>
+        <strong>@Model.CompletedBookings.ToString("N0")</strong>
+    </section>
+    <section class="panel statistics-card">
+        <span class="statistics-icon" aria-hidden="true"><partial name="_Icon" model='@("statistics")' /></span>
+        <h2>Doanh thu đơn hoàn thành</h2>
+        <strong>@UiText.Money(Model.CompletedRevenue)</strong>
+    </section>
+</div>
+
+<div class="detail-grid">
+    <section class="panel">
+        <h2>Đơn theo trạng thái</h2>
+        @if (total == 0)
+        {
+            <p class="muted">Chưa có đơn đặt lịch trong khoảng thời gian này.</p>
+        }
+        <dl class="statistics-statuses">
+            @foreach (var item in Model.BookingStatuses)
+            {
+                var percent = total == 0 ? 0 : (int)Math.Round(item.Count * 100.0 / total);
+                <div class="statistics-status">
+                    <dt><partial name="_BookingStatus" model="item.Status" /></dt>
+                    <dd>
+                        <div class="statistics-track" aria-hidden="true"><span style="width: @(percent)%"></span></div>
+                        <strong>@item.Count.ToString("N0")</strong>
+                    </dd>
+                </div>
+            }
+        </dl>
+    </section>
+    <section class="panel">
+        <h2>Tổng quan hệ thống</h2>
+        <p class="muted">Số liệu hiện tại của toàn hệ thống.</p>
+        <dl class="detail-list">
+            <div><dt>Tài khoản khách hàng</dt><dd>@Model.Customers.ToString("N0")</dd></div>
+            <div><dt>Dịch vụ đang hiển thị</dt><dd>@Model.VisibleServices.ToString("N0")</dd></div>
+            <div><dt>Nhân viên hoạt động</dt><dd>@Model.ActiveStaff.ToString("N0")</dd></div>
+        </dl>
+    </section>
+</div>

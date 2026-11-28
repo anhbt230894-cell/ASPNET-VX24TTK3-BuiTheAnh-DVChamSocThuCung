@@ -1,0 +1,15 @@
+@model BookingDetailsVM
+@{
+    ViewData["Title"] = "Đã gửi yêu cầu đặt lịch";
+}
+<section class="site-wrap content-section">
+    <div class="empty-state success-state">
+        <span class="pet-icon"><partial name="_Icon" model='@("check")' /></span>
+        <h1>Đã gửi yêu cầu đặt lịch</h1>
+        <p>Mã đơn của bạn là <strong>#@Model.Order.Id</strong>. Bạn có thể theo dõi trạng thái trong mục Lịch của tôi.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-2">
+            <a class="btn btn-patie" asp-action="Details" asp-route-id="@Model.Order.Id">Xem chi tiết</a>
+            <a class="btn btn-outline-patie" asp-action="History">Lịch của tôi</a>
+        </div>
+    </div>
+</section>

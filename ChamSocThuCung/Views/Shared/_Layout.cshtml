@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <partial name="_Head" />
+</head>
+<body>
+    @{
+        var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+        var isAdmin = User.IsInRole(Roles.Admin);
+        var isCustomer = User.IsInRole(Roles.Customer);
+    }
+    <a class="visually-hidden-focusable skip-link" href="#noi-dung">Đến nội dung chính</a>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg site-wrap" aria-label="Điều hướng chính">
+            <partial name="_Brand" />
+            <button class="navbar-toggler menu-button" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu"
+                    aria-controls="site-menu" aria-expanded="false" aria-label="Mở hoặc đóng menu">
+                <span aria-hidden="true">☰</span>
+            </button>
+            <div class="collapse navbar-collapse" id="site-menu">
+                <div class="navbar-nav site-nav">
+                    <a class="nav-link @(controller == "Home" ? "active" : null)" asp-controller="Home" asp-action="Index">Trang chủ</a>
+                    <a class="nav-link @(controller == "Service" ? "active" : null)" asp-controller="Service" asp-action="Index">Dịch vụ</a>
+                    @if (isCustomer)
+                    {
+                        <a class="nav-link @(controller == "Pet" ? "active" : null)" asp-controller="Pet" asp-action="Index">Thú cưng</a>
+                        <a class="nav-link @(controller == "Booking" ? "active" : null)" asp-controller="Booking" asp-action="History">Lịch của tôi</a>
+                    }
+                </div>
+                <div class="site-actions">
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <div class="dropdown">
+                            <button class="btn text-purple dropdown-toggle account-button" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                @User.Identity.Name
+                            </button>
+                            <div class="dropdown-menu dropdown-menu-lg-end">
+                                <a class="dropdown-item" asp-controller="Account" asp-action="Profile">Hồ sơ cá nhân</a>
+                                <a class="dropdown-item" asp-controller="Account" asp-action="ChangePassword">Đổi mật khẩu</a>
+                                <form asp-controller="Account" asp-action="Logout" method="post"><button class="dropdown-item" type="submit">Đăng xuất</button></form>
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <a class="login-link" asp-controller="Account" asp-action="Login">Đăng nhập</a>
+                    }
+                    @if (isAdmin)
+                    {
+                        <a class="btn btn-patie btn-stitch" asp-area="Admin" asp-controller="Statistics" asp-action="Index">Quản trị <span aria-hidden="true">↗</span></a>
+                    }
+                    else
+                    {
+                        <a class="btn btn-patie btn-stitch" asp-controller="Booking" asp-action="Create">Đặt lịch <span aria-hidden="true">↗</span></a>
+                    }
+                </div>
+            </div>
+        </nav>
+    </header>
+    <partial name="_Notifications" />
+    <main id="noi-dung" class="site-main">@RenderBody()</main>
+    <footer class="site-footer">
+        <div class="site-wrap footer-inner">
+            <partial name="_Brand" />
+            <p class="mb-0">Chăm sóc thú cưng ngay tại nhà.</p>
+            <a asp-controller="Service" asp-action="Index">Khám phá dịch vụ <span aria-hidden="true">↗</span></a>
+        </div>
+    </footer>
+    <partial name="_ConfirmDialog" />
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+

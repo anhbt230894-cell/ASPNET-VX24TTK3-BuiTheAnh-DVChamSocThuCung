@@ -1,0 +1,43 @@
+@model PagedList<CustomerItem>
+@{
+    ViewData["Title"] = "Khách hàng";
+}
+<div class="page-heading">
+    <div><p class="eyebrow">TÀI KHOẢN</p><h1>Quản lý khách hàng</h1><p>Quản lý trạng thái tài khoản và hỗ trợ cấp mật khẩu tạm.</p></div>
+</div>
+<form method="get" class="filter-form">
+    <div><label class="form-label" for="search">Tìm khách hàng</label><input class="form-control" id="search" name="search" type="search" value="@ViewData["Search"]" placeholder="Tên, email hoặc số điện thoại" /></div>
+    <button class="btn btn-soft" type="submit">Tìm kiếm</button>
+</form>
+@if (Model.Items.Count == 0)
+{
+    <div class="empty-state"><h2>Không tìm thấy khách hàng</h2><p>Thử từ khóa khác hoặc xóa bộ lọc.</p></div>
+}
+else
+{
+    <div class="table-panel table-responsive" tabindex="0" role="region" aria-label="Danh sách khách hàng">
+        <table class="table align-middle">
+            <thead><tr><th scope="col">Khách hàng</th><th scope="col">Số điện thoại</th><th scope="col">Trạng thái</th><th scope="col">Thao tác</th></tr></thead>
+            <tbody>
+                @foreach (var item in Model.Items)
+                {
+                    <tr>
+                        <th scope="row">@item.Name<small class="table-subtext">@item.Email</small></th><td>@item.Phone</td>
+                        <td><span class="status-pill @(item.Active ? "status-3" : "status-4")">@(item.Active ? "Hoạt động" : "Đã khóa")</span></td>
+                        <td><div class="table-actions">
+                            <form asp-action="SetActive" asp-route-id="@item.Id" asp-route-active="@(!item.Active)" method="post"
+                                  data-confirm="@(item.Active ? $"Bạn muốn khóa tài khoản {item.Email}? Các phiên đăng nhập hiện tại của khách hàng sẽ bị vô hiệu hóa." : $"Bạn muốn mở khóa tài khoản {item.Email}?")">
+                                <button class="btn @(item.Active ? "btn-danger-soft" : "btn-soft") btn-sm text-nowrap" type="submit">@(item.Active ? "Khóa tài khoản" : "Mở khóa")</button>
+                            </form>
+                            <form asp-action="ResetPassword" asp-route-id="@item.Id" method="post" data-confirm="Bạn muốn cấp mật khẩu tạm cho khách hàng này?">
+                                <button class="btn btn-soft btn-sm text-nowrap" type="submit">Cấp mật khẩu tạm</button>
+                            </form>
+                        </div></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <partial name="_Pagination" model="Model.Pagination" />
+}
+

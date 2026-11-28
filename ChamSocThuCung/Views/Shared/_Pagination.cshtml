@@ -1,0 +1,17 @@
+@model Pagination
+@if (Model.TotalPages > 1)
+{
+    var query = Context.Request.Query.Where(x => !string.Equals(x.Key, "page", StringComparison.OrdinalIgnoreCase))
+        .ToDictionary(x => x.Key, x => x.Value.ToString(), StringComparer.OrdinalIgnoreCase);
+    <nav class="pager" aria-label="Phân trang">
+        @if (Model.Page > 1)
+        {
+            <a class="btn btn-soft btn-sm" asp-all-route-data="query" asp-route-page="@(Model.Page - 1)">← Trang trước</a>
+        }
+        <span>Trang @Model.Page / @Model.TotalPages</span>
+        @if (Model.Page < Model.TotalPages)
+        {
+            <a class="btn btn-soft btn-sm" asp-all-route-data="query" asp-route-page="@(Model.Page + 1)">Trang sau →</a>
+        }
+    </nav>
+}

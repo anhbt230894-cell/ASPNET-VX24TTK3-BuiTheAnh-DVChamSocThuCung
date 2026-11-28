@@ -1,0 +1,24 @@
+@model BookingDetailsVM
+@{
+    ViewData["Title"] = $"Đơn đặt lịch #{Model.Order.Id}";
+}
+<section class="site-wrap content-section">
+    <a class="back-link" asp-action="History">← Lịch của tôi</a>
+    <div class="page-heading">
+        <div><p class="eyebrow">CHI TIẾT LỊCH HẸN</p><h1>Đơn đặt lịch #@Model.Order.Id</h1></div>
+        <partial name="_BookingStatus" model="Model.Order.Status" />
+    </div>
+    <partial name="_BookingInfo" model="Model" />
+    @if (Model.CanCancel)
+    {
+        <section class="panel action-panel">
+            <h2>Hủy lịch hẹn</h2>
+            <p class="muted">Bạn có thể hủy khi còn ít nhất 2 giờ trước giờ hẹn.</p>
+            <form asp-action="Cancel" asp-route-id="@Model.Order.Id" method="post" class="form-stack" novalidate data-confirm="Bạn muốn hủy lịch hẹn này?">
+                <div><label for="cancel-reason" class="form-label">Lý do hủy</label><textarea id="cancel-reason" name="Reason" class="form-control" rows="2" maxlength="250" required></textarea></div>
+                <button class="btn btn-danger-soft align-self-start" type="submit">Hủy lịch hẹn</button>
+            </form>
+        </section>
+    }
+</section>
+

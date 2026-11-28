@@ -1,0 +1,32 @@
+@model BookingDetailsVM
+<div class="detail-grid">
+    <section class="panel">
+        <h2>Dịch vụ đã chọn</h2>
+        <dl class="invoice">
+            @foreach (var service in Model.Services)
+            {
+                <div><dt>@service.Name</dt><dd>@UiText.Money(service.Price)</dd></div>
+            }
+            <div class="invoice-total"><dt>Tổng tiền</dt><dd>@UiText.Money(Model.Order.Total)</dd></div>
+        </dl>
+        <p class="muted mb-0">Thanh toán bằng tiền mặt sau khi hoàn thành dịch vụ.</p>
+    </section>
+    <section class="panel">
+        <h2>Thông tin lịch hẹn</h2>
+        <dl class="detail-list">
+            <div><dt>Thú cưng</dt><dd>@Model.Order.Pet</dd></div>
+            <div><dt>Giờ hẹn</dt><dd>@BookingTime.Display(Model.Order.Appointment)</dd></div>
+            <div><dt>Thời lượng</dt><dd>@Model.Duration phút</dd></div>
+            <div><dt>Địa chỉ</dt><dd>@Model.Address</dd></div>
+            <div><dt>Nhân viên</dt><dd>@(Model.Order.Staff ?? "Chưa phân công")</dd></div>
+            @if (!string.IsNullOrEmpty(Model.Notes))
+            {
+                <div><dt>Ghi chú</dt><dd>@Model.Notes</dd></div>
+            }
+            @if (!string.IsNullOrEmpty(Model.Reason))
+            {
+                <div><dt>Lý do hủy hoặc từ chối</dt><dd>@Model.Reason</dd></div>
+            }
+        </dl>
+    </section>
+</div>

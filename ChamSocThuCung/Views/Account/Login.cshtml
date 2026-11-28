@@ -1,0 +1,19 @@
+@model LoginVM
+@{
+    ViewData["Title"] = "Đăng nhập";
+}
+<section class="site-wrap content-section">
+    <div class="auth-card">
+        <p class="eyebrow"><partial name="_Icon" model='@("paw")' /> TÀI KHOẢN PATIE</p>
+        <h1>Đăng nhập</h1>
+        <p class="muted">Đăng nhập để đặt lịch và theo dõi các lịch hẹn.</p>
+        <form asp-action="Login" method="post" class="form-stack" novalidate>
+            <input asp-for="ReturnUrl" type="hidden" />
+            <div><label asp-for="Email" class="form-label"></label><input asp-for="Email" class="form-control" autocomplete="email" /><span asp-validation-for="Email"></span></div>
+            <div><label asp-for="Password" class="form-label"></label><input asp-for="Password" class="form-control" autocomplete="current-password" /><span asp-validation-for="Password"></span></div>
+            <a asp-action="ForgotPassword" class="form-link">Quên mật khẩu?</a>
+            <button class="btn btn-patie" type="submit">Đăng nhập</button>
+        </form>
+        <p class="auth-bottom">Chưa có tài khoản? <a asp-action="Register">Đăng ký</a></p>
+    </div>
+</section>

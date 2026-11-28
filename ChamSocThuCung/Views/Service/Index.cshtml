@@ -1,0 +1,28 @@
+@model CatalogVM
+@{
+    ViewData["Title"] = "Dịch vụ chăm sóc";
+}
+<section class="page-banner">
+    <div class="site-wrap">
+        <p class="eyebrow"><partial name="_Icon" model='@("paw")' /> CHĂM SÓC TẬN NHÀ</p>
+        <h1>Dịch vụ chăm sóc thú cưng</h1>
+        <p>Chọn dịch vụ phù hợp rồi đặt lịch theo giờ thuận tiện cho bạn.</p>
+    </div>
+</section>
+<section class="site-wrap content-section compact">
+    <partial name="_CatalogFilter" model="Model" />
+    @if (Model.Services.Items.Count == 0)
+    {
+        <div class="empty-state"><h2>Không tìm thấy dịch vụ</h2><p>Hãy thử từ khóa hoặc loại dịch vụ khác.</p></div>
+    }
+    else
+    {
+        <div class="service-grid">
+            @foreach (var item in Model.Services.Items)
+            {
+                <partial name="_ServiceCard" model="item" />
+            }
+        </div>
+        <partial name="_Pagination" model="Model.Services.Pagination" />
+    }
+</section>

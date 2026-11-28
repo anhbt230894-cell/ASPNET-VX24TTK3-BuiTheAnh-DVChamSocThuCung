@@ -1,0 +1,10 @@
+@model StaffEditVM
+<div class="form-shell admin-form">
+    <a class="back-link" asp-action="Index">← Danh sách nhân viên</a>
+    <h1>@ViewData["Title"]</h1>
+    <form asp-action="@ViewContext.RouteData.Values["action"]" asp-route-id="@ViewContext.RouteData.Values["id"]" method="post" class="panel form-stack" novalidate data-confirm="Bạn muốn lưu thông tin nhân viên này?">
+        <div><label asp-for="Name" class="form-label"></label><input asp-for="Name" class="form-control" autocomplete="name" /><span asp-validation-for="Name"></span></div>
+        <div><label asp-for="Phone" class="form-label"></label><input asp-for="Phone" type="tel" class="form-control" autocomplete="tel" /><span asp-validation-for="Phone"></span></div>
+        <button class="btn btn-patie align-self-start" type="submit">Lưu nhân viên</button>
+    </form>
+</div>

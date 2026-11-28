@@ -1,0 +1,32 @@
+@{
+    var success = TempData["ThanhCong"] as string;
+    var error = TempData["Loi"] as string;
+    if (error is null && !ViewData.ModelState.IsValid)
+    {
+        error = ViewData.ModelState.TryGetValue("", out var summary) && summary.Errors.Count > 0
+            ? summary.Errors[0].ErrorMessage
+            : ViewData.ModelState.Values.SelectMany(value => value.Errors)
+                .Select(item => item.ErrorMessage)
+                .FirstOrDefault(message => !string.IsNullOrWhiteSpace(message))
+                ?? "Vui lòng kiểm tra các thông tin được đánh dấu.";
+    }
+}
+@if (!string.IsNullOrEmpty(success) || !string.IsNullOrEmpty(error))
+{
+    <div class="notifications">
+        @if (!string.IsNullOrEmpty(success))
+        {
+            <div class="notice notice-success" data-notice role="status">
+                <partial name="_Icon" model='@("check")' /><span>@success</span>
+                <button type="button" class="btn-close" data-dismiss-notice aria-label="Đóng thông báo"></button>
+            </div>
+        }
+        @if (!string.IsNullOrEmpty(error))
+        {
+            <div class="notice notice-error" data-notice role="alert">
+                <partial name="_Icon" model='@("info")' /><span>@error</span>
+                <button type="button" class="btn-close" data-dismiss-notice aria-label="Đóng thông báo"></button>
+            </div>
+        }
+    </div>
+}

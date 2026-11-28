@@ -1,0 +1,25 @@
+@model ServiceItem
+@{
+    ViewData["Title"] = Model.Name;
+}
+<section class="site-wrap content-section">
+    <a class="back-link" asp-action="Index">← Tất cả dịch vụ</a>
+    <div class="service-detail">
+        <div class="service-detail-photo"><img src="@Url.Content(Model.ImageUrl)" alt="@Model.Name" /></div>
+        <div class="service-detail-copy">
+            <h1>@Model.Name</h1>
+            <dl class="service-detail-pricing">
+                <div><dt>Đơn giá tại nhà</dt><dd class="service-detail-price">@UiText.Money(Model.Price)</dd></div>
+                <div><dt>Thời lượng dự kiến</dt><dd><partial name="_Icon" model='@("clock")' /> @Model.Duration phút</dd></div>
+            </dl>
+            <section class="service-description-section" aria-labelledby="service-description-title">
+                <h2 id="service-description-title">Mô tả dịch vụ</h2>
+                <div class="service-description-detail">@(Model.Description ?? "Dịch vụ chăm sóc thú cưng tại nhà theo lịch hẹn.")</div>
+            </section>
+            @if (!User.IsInRole(Roles.Admin))
+            {
+                <a class="btn btn-patie btn-stitch mt-4" asp-controller="Booking" asp-action="Create" asp-route-serviceId="@Model.Id">Đặt dịch vụ này <span aria-hidden="true">↗</span></a>
+            }
+        </div>
+    </div>
+</section>

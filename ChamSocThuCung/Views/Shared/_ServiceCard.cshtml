@@ -1,0 +1,14 @@
+@model ServiceItem
+<article class="service-card">
+    <div class="service-image"><img src="@Url.Content(Model.ImageUrl)" alt="" width="170" height="170" loading="lazy" /></div>
+    <div class="service-card-body">
+        <span class="service-category">@Model.Category</span>
+        <h3><a asp-area="" asp-controller="Service" asp-action="Details" asp-route-id="@Model.Id">@Model.Name</a></h3>
+        @if (!string.IsNullOrEmpty(Model.Description))
+        {
+            <p class="service-description">@Model.Description</p>
+        }
+        <div class="service-meta"><strong>@UiText.Money(Model.Price)</strong><span><partial name="_Icon" model='@("clock")' /> @Model.Duration phút</span></div>
+        <a class="service-link" asp-area="" asp-controller="Service" asp-action="Details" asp-route-id="@Model.Id">Xem chi tiết <span aria-hidden="true">↗</span></a>
+    </div>
+</article>

@@ -1,0 +1,57 @@
+@model IReadOnlyList<ServiceItem>
+@{
+    ViewData["Title"] = "Chăm sóc thú cưng tại nhà";
+}
+<section class="home-hero">
+    <img class="hero-decoration hero-bone" src="~/images/Group.png" alt="" />
+    <img class="hero-decoration hero-paw" src="~/images/Group-2.png" alt="" />
+    <img class="hero-decoration hero-ball" src="~/images/Group-3.png" alt="" />
+    <img class="hero-decoration hero-bowl" src="~/images/Group-1.png" alt="" />
+    <img class="hero-pet hero-cat" src="~/images/cat.png" alt="" fetchpriority="high" />
+    <img class="hero-pet hero-dog" src="~/images/dog.png" alt="" fetchpriority="high" />
+    <div class="hero-content">
+        <p class="eyebrow"><partial name="_Icon" model='@("paw")' /> DỊCH VỤ TẬN NHÀ</p>
+        <h1>Chăm sóc thú cưng <span>ngay tại nhà</span></h1>
+        <p class="hero-intro">Tắm, cắt tỉa, tiêm phòng và trông giữ. Chọn dịch vụ và giờ hẹn, Patie sẽ đến tận nhà bạn.</p>
+        <div class="hero-actions">
+            <a class="btn btn-patie btn-stitch" asp-controller="Service" asp-action="Index">Khám phá dịch vụ <span aria-hidden="true">↗</span></a>
+            @if (!User.IsInRole(Roles.Admin))
+            {
+                <a class="btn btn-outline-patie" asp-controller="Booking" asp-action="Create">Đặt lịch ngay</a>
+            }
+        </div>
+    </div>
+</section>
+@if (Model.Count > 0)
+{
+    <section class="site-wrap content-section" aria-labelledby="featured-title">
+        <div class="section-heading section-heading-center">
+            <p class="eyebrow"><partial name="_Icon" model='@("paw")' /> DỊCH VỤ NỔI BẬT</p>
+            <h2 id="featured-title">Chọn dịch vụ cho bé</h2>
+            <p>Tìm dịch vụ phù hợp với nhu cầu chăm sóc thú cưng của bạn.</p>
+        </div>
+        <div class="service-grid">
+            @foreach (var item in Model)
+            {
+                <partial name="_ServiceCard" model="item" />
+            }
+        </div>
+        <div class="text-center mt-4">
+            <a class="btn btn-outline-patie" asp-controller="Service" asp-action="Index">Xem tất cả dịch vụ <span aria-hidden="true">↗</span></a>
+        </div>
+    </section>
+}
+<section class="how-section">
+    <div class="site-wrap how-grid">
+        <div class="how-photo"><img src="~/images/about-us-1.png" loading="lazy" alt="Thú cưng được chăm sóc lông" /></div>
+        <div>
+            <p class="eyebrow"><partial name="_Icon" model='@("paw")' /> CÁCH ĐẶT LỊCH</p>
+            <h2>Đặt lịch trong ba bước</h2>
+            <ol class="steps">
+                <li><span>01</span><div><strong>Chọn dịch vụ</strong><p>Thêm một hoặc nhiều dịch vụ cho thú cưng.</p></div></li>
+                <li><span>02</span><div><strong>Chọn giờ hẹn</strong><p>Chọn ngày giờ phù hợp và nhập địa chỉ thực hiện.</p></div></li>
+                <li><span>03</span><div><strong>Đón nhân viên tại nhà</strong><p>Theo dõi xác nhận lịch và thanh toán tiền mặt sau khi hoàn thành.</p></div></li>
+            </ol>
+        </div>
+    </div>
+</section>

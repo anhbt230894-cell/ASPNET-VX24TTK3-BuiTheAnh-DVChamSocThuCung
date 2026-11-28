@@ -1,0 +1,29 @@
+@model PetEditVM
+<section class="site-wrap content-section">
+    <div class="form-shell">
+        <a class="back-link" asp-action="Index">← Thú cưng của tôi</a>
+        <h1>@ViewData["Title"]</h1>
+        <form method="post" asp-action="@ViewContext.RouteData.Values["action"]" asp-route-id="@ViewContext.RouteData.Values["id"]" class="panel form-stack" novalidate>
+            <input asp-for="ReturnUrl" type="hidden" />
+            <div><label asp-for="Name" class="form-label"></label><input asp-for="Name" class="form-control" /><span asp-validation-for="Name"></span></div>
+            <div>
+                <label asp-for="Type" class="form-label"></label>
+                <select asp-for="Type" class="form-select">
+                    <option value="">Chọn loài</option>
+                    @foreach (var type in CatalogOptions.PetTypes)
+                    {
+                        <option value="@type">@type</option>
+                    }
+                </select>
+                <span asp-validation-for="Type"></span>
+            </div>
+            <div><label asp-for="Breed" class="form-label"></label><input asp-for="Breed" class="form-control" /><span asp-validation-for="Breed"></span></div>
+            <div class="form-columns">
+                <div><label asp-for="Age" class="form-label"></label><input asp-for="Age" class="form-control" min="0" /><span asp-validation-for="Age"></span></div>
+                <div><label asp-for="Weight" class="form-label"></label><input asp-for="Weight" type="text" inputmode="decimal" class="form-control" /><span asp-validation-for="Weight"></span></div>
+            </div>
+            <div><label asp-for="Notes" class="form-label"></label><textarea asp-for="Notes" class="form-control" rows="3"></textarea><span asp-validation-for="Notes"></span></div>
+            <button class="btn btn-patie align-self-start" type="submit">Lưu hồ sơ</button>
+        </form>
+    </div>
+</section>

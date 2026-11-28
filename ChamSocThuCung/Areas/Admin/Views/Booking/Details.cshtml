@@ -1,0 +1,56 @@
+@model BookingDetailsVM
+@{
+    ViewData["Title"] = $"Đơn đặt lịch #{Model.Order.Id}";
+}
+<a class="back-link" asp-action="Index">← Danh sách đơn</a>
+<div class="page-heading">
+    <div><p class="eyebrow">ĐIỀU PHỐI DỊCH VỤ</p><h1>Đơn đặt lịch #@Model.Order.Id</h1><p>@Model.Order.Customer · @Model.CustomerPhone</p></div>
+    <partial name="_BookingStatus" model="Model.Order.Status" />
+</div>
+<partial name="_BookingInfo" model="Model" />
+@if (Model.Order.Status == TrangThaiDon.ChoXacNhan)
+{
+    <div class="detail-grid mt-4">
+        <section class="panel">
+            <h2>Xác nhận và phân công</h2>
+            @if (Model.FreeStaff.Count > 0)
+            {
+                <form asp-action="Assign" asp-route-id="@Model.Order.Id" method="post" class="form-stack" novalidate data-confirm="Bạn muốn xác nhận đơn đặt lịch và phân công nhân viên đã chọn?">
+                    <div>
+                        <label for="staffId" class="form-label">Nhân viên rảnh trong khung giờ này</label>
+                        <select id="staffId" name="staffId" class="form-select" required>
+                            <option value="">Chọn nhân viên</option>
+                            @foreach (var staff in Model.FreeStaff)
+                            {
+                                <option value="@staff.Id">@staff.Name</option>
+                            }
+                        </select>
+                    </div>
+                    <button class="btn btn-patie align-self-start" type="submit">Xác nhận đơn</button>
+                </form>
+            }
+            else
+            {
+                <p class="muted mb-0">Hiện không có nhân viên rảnh trong khung giờ này.</p>
+            }
+        </section>
+        <section class="panel">
+            <h2>Từ chối đơn</h2>
+            <form asp-action="Reject" asp-route-id="@Model.Order.Id" method="post" class="form-stack" novalidate data-confirm="Bạn muốn từ chối đơn đặt lịch này?">
+                <div><label for="reject-reason" class="form-label">Lý do từ chối</label><textarea id="reject-reason" name="Reason" class="form-control" rows="2" maxlength="250" required></textarea></div>
+                <button class="btn btn-danger-soft align-self-start" type="submit">Từ chối đơn</button>
+            </form>
+        </section>
+    </div>
+}
+else if (Model.Order.Status is TrangThaiDon.DaXacNhan or TrangThaiDon.DangThucHien)
+{
+    var start = Model.Order.Status == TrangThaiDon.DaXacNhan;
+    <section class="panel action-panel">
+        <h2>Cập nhật tiến độ</h2>
+        <form asp-action="@(start ? "Start" : "Complete")" asp-route-id="@Model.Order.Id" method="post"
+              data-confirm="@(start ? "Bạn muốn chuyển đơn sang trạng thái Đang thực hiện?" : "Bạn muốn đánh dấu đơn đã hoàn thành? Giá trị đơn sẽ được tính vào doanh thu.")">
+            <button class="btn btn-patie" type="submit">@(start ? "Bắt đầu thực hiện" : "Đánh dấu hoàn thành")</button>
+        </form>
+    </section>
+}

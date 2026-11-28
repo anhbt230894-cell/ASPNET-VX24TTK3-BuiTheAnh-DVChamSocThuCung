@@ -1,0 +1,59 @@
+@model BookingCreateVM
+@{
+    ViewData["Title"] = "Đặt lịch chăm sóc";
+}
+<section class="site-wrap content-section">
+    <div class="page-heading">
+        <div><p class="eyebrow"><partial name="_Icon" model='@("calendar")' /> ĐẶT LỊCH TẠI NHÀ</p><h1>Đặt lịch chăm sóc</h1><p>Chọn dịch vụ, giờ hẹn và địa chỉ để Patie đến chăm sóc thú cưng.</p></div>
+    </div>
+    <form asp-action="Create" method="post" class="booking-grid" novalidate>
+        <div class="panel form-stack">
+            <h2>Thông tin lịch hẹn</h2>
+            <div>
+                <label asp-for="PetId" class="form-label"></label>
+                <select asp-for="PetId" class="form-select">
+                    <option value="">Chọn thú cưng</option>
+                    @foreach (var pet in Model.Pets)
+                    {
+                        <option value="@pet.Id">@pet.Name · @pet.Type</option>
+                    }
+                </select>
+                <span asp-validation-for="PetId"></span>
+                <a class="form-link mt-2" asp-controller="Pet" asp-action="Create" asp-route-returnUrl="@Url.Action("Create", "Booking")">+ Thêm thú cưng</a>
+            </div>
+            <div>
+                <label asp-for="Appointment" class="form-label"></label>
+                <input asp-for="Appointment" asp-format="{0:yyyy-MM-ddTHH:mm}" type="datetime-local" min="@Model.MinAppointment" class="form-control" />
+                <span asp-validation-for="Appointment"></span>
+                <p class="form-text mb-0">Giờ Việt Nam, từ 07:00 đến 20:00 và cách hiện tại ít nhất 2 giờ.</p>
+            </div>
+            <div><label asp-for="Address" class="form-label"></label><textarea asp-for="Address" rows="2" class="form-control" autocomplete="street-address"></textarea><span asp-validation-for="Address"></span></div>
+            <div><label asp-for="Notes" class="form-label"></label><textarea asp-for="Notes" rows="3" class="form-control" placeholder="Lưu ý cho nhân viên nếu có"></textarea><span asp-validation-for="Notes"></span></div>
+        </div>
+        <div class="panel booking-summary">
+            <h2>Chọn dịch vụ</h2>
+            @if (Model.Services.Count == 0)
+            {
+                <p class="muted">Hiện chưa có dịch vụ nhận lịch.</p>
+            }
+            else
+            {
+                <fieldset class="booking-options">
+                    <legend class="visually-hidden">Danh sách dịch vụ</legend>
+                    @foreach (var service in Model.Services)
+                    {
+                        <label class="booking-option" for="service-@service.Id">
+                            <input class="form-check-input" id="service-@service.Id" type="checkbox" name="ServiceIds" value="@service.Id" checked="@Model.ServiceIds.Contains(service.Id)" aria-labelledby="service-name-@service.Id" aria-describedby="service-duration-@service.Id service-price-@service.Id" data-service-price="@service.Price.ToString(System.Globalization.CultureInfo.InvariantCulture)" />
+                            <span class="booking-option-info"><strong id="service-name-@service.Id">@service.Name</strong><small id="service-duration-@service.Id">@service.Duration phút</small></span>
+                            <strong class="booking-option-price" id="service-price-@service.Id">@UiText.Money(service.Price)</strong>
+                        </label>
+                    }
+                </fieldset>
+                <span asp-validation-for="ServiceIds"></span>
+                <div class="booking-total"><span>Tổng dự kiến</span><strong id="booking-total" aria-live="polite">@UiText.Money(Model.Services.Where(x => Model.ServiceIds.Contains(x.Id)).Sum(x => x.Price))</strong></div>
+                <p class="muted">Thanh toán tiền mặt sau khi hoàn thành.</p>
+                <button class="btn btn-patie w-100" type="submit">Gửi yêu cầu đặt lịch</button>
+            }
+        </div>
+    </form>
+</section>

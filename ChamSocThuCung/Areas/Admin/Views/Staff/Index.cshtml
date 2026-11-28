@@ -1,0 +1,42 @@
+@model PagedList<StaffItem>
+@{
+    ViewData["Title"] = "Nhân viên";
+}
+<div class="page-heading">
+    <div><p class="eyebrow">NHÂN SỰ</p><h1>Quản lý nhân viên</h1><p>Quản lý hồ sơ và trạng thái nhận lịch của nhân viên.</p></div>
+    <a class="btn btn-patie" asp-action="Create">+ Thêm nhân viên</a>
+</div>
+<form method="get" class="filter-form">
+    <div><label class="form-label" for="search">Tìm nhân viên</label><input class="form-control" id="search" name="search" type="search" value="@ViewData["Search"]" placeholder="Tên hoặc số điện thoại" /></div>
+    <button class="btn btn-soft" type="submit">Tìm kiếm</button>
+</form>
+@if (Model.Items.Count == 0)
+{
+    <div class="empty-state"><h2>Không tìm thấy nhân viên</h2><p>Thử từ khóa khác hoặc thêm nhân viên mới.</p></div>
+}
+else
+{
+    <div class="table-panel table-responsive" tabindex="0" role="region" aria-label="Danh sách nhân viên">
+        <table class="table align-middle">
+            <thead><tr><th scope="col">Nhân viên</th><th scope="col">Số điện thoại</th><th scope="col">Trạng thái</th><th scope="col">Thao tác</th></tr></thead>
+            <tbody>
+                @foreach (var item in Model.Items)
+                {
+                    <tr>
+                        <th scope="row">@item.Name</th><td>@item.Phone</td>
+                        <td><span class="status-pill @(item.Active ? "status-3" : "status-4")">@(item.Active ? "Hoạt động" : "Đã ngưng")</span></td>
+                        <td><div class="table-actions">
+                            <a class="btn btn-soft btn-sm" asp-action="Edit" asp-route-id="@item.Id">Sửa</a>
+                            <form asp-action="SetActive" asp-route-id="@item.Id" asp-route-active="@(!item.Active)" method="post"
+                                  data-confirm="@(item.Active ? $"Bạn muốn ngưng hoạt động nhân viên {item.Name}? Nhân viên sẽ không được phân công lịch mới." : $"Bạn muốn kích hoạt lại nhân viên {item.Name}?")">
+                                <button class="btn @(item.Active ? "btn-danger-soft" : "btn-soft") btn-sm text-nowrap" type="submit">@(item.Active ? "Ngưng hoạt động" : "Kích hoạt")</button>
+                            </form>
+                        </div></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <partial name="_Pagination" model="Model.Pagination" />
+}
+

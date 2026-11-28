@@ -1,0 +1,42 @@
+@model CatalogVM
+@{
+    ViewData["Title"] = "Dịch vụ";
+}
+<div class="page-heading">
+    <div><p class="eyebrow">DANH MỤC</p><h1>Quản lý dịch vụ</h1><p>Cập nhật giá, thời lượng và trạng thái nhận lịch của từng dịch vụ.</p></div>
+    <a class="btn btn-patie" asp-action="Create">+ Thêm dịch vụ</a>
+</div>
+<partial name="_CatalogFilter" model="Model" />
+@if (Model.Services.Items.Count == 0)
+{
+    <div class="empty-state"><h2>Không tìm thấy dịch vụ</h2><p>Hãy thử bộ lọc khác hoặc thêm dịch vụ mới.</p></div>
+}
+else
+{
+    <div class="table-panel table-responsive" tabindex="0" role="region" aria-label="Danh sách dịch vụ">
+        <table class="table align-middle">
+            <thead><tr><th scope="col">Dịch vụ</th><th scope="col">Loại</th><th scope="col">Giá</th><th scope="col">Thời lượng</th><th scope="col">Trạng thái</th><th scope="col">Thao tác</th></tr></thead>
+            <tbody>
+                @foreach (var item in Model.Services.Items)
+                {
+                    <tr>
+                        <th scope="row"><div class="table-service"><img src="@Url.Content(item.ImageUrl)" alt="" loading="lazy" />@item.Name</div></th>
+                        <td>@item.Category</td><td class="text-nowrap">@UiText.Money(item.Price)</td><td class="text-nowrap">@item.Duration phút</td>
+                        <td><span class="status-pill @(item.Active ? "status-3" : "status-4")">@(item.Active ? "Đang hiển thị" : "Đã ẩn")</span></td>
+                        <td>
+                            <div class="table-actions">
+                                <a class="btn btn-soft btn-sm" asp-action="Edit" asp-route-id="@item.Id">Sửa</a>
+                                <form asp-action="SetActive" asp-route-id="@item.Id" asp-route-active="@(!item.Active)" method="post"
+                                      data-confirm="@(item.Active ? $"Bạn muốn ẩn dịch vụ {item.Name}? Dịch vụ sẽ ngừng nhận lịch mới." : $"Bạn muốn hiển thị lại dịch vụ {item.Name}?")">
+                                    <button class="btn @(item.Active ? "btn-danger-soft" : "btn-soft") btn-sm text-nowrap" type="submit">@(item.Active ? "Ẩn" : "Hiển thị")</button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <partial name="_Pagination" model="Model.Services.Pagination" />
+}
+

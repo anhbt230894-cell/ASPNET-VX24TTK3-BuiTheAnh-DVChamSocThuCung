@@ -1,0 +1,18 @@
+@model CatalogVM
+<form method="get" class="filter-form">
+    <div>
+        <label class="form-label" for="search">Tìm dịch vụ</label>
+        <input class="form-control" id="search" name="search" type="search" value="@Model.Search" placeholder="Nhập tên dịch vụ" />
+    </div>
+    <div>
+        <label class="form-label" for="category">Loại dịch vụ</label>
+        <select class="form-select" id="category" name="category">
+            <option value="">Tất cả loại dịch vụ</option>
+            @foreach (var category in CatalogOptions.Categories)
+            {
+                <option value="@category" selected="@(category == Model.Category)">@category</option>
+            }
+        </select>
+    </div>
+    <button type="submit" class="btn btn-soft">Tìm kiếm</button>
+</form>

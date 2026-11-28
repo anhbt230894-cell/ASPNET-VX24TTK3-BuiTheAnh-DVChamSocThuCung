@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <partial name="_Head" />
+</head>
+<body class="admin-body">
+    @{
+        var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+        var links = new[] {
+            (Name: "Statistics", Label: "Thống kê", Icon: "statistics"),
+            (Name: "Booking", Label: "Đơn đặt lịch", Icon: "calendar"),
+            (Name: "Service", Label: "Dịch vụ", Icon: "paw"),
+            (Name: "Staff", Label: "Nhân viên", Icon: "staff"),
+            (Name: "User", Label: "Khách hàng", Icon: "user")
+        };
+    }
+    <a class="visually-hidden-focusable skip-link" href="#noi-dung">Đến nội dung chính</a>
+    <div class="admin-shell">
+        <aside class="offcanvas-lg offcanvas-start admin-sidebar" id="admin-menu" tabindex="-1" aria-labelledby="admin-menu-label">
+            <div class="admin-brand">
+                <a asp-area="Admin" asp-controller="Statistics" asp-action="Index" class="brand">
+                    <span class="brand-mark"><img src="~/images/paw.svg" alt="" width="22" height="20" /></span>
+                    <span>Patie<small id="admin-menu-label">TRANG QUẢN TRỊ</small></span>
+                </a>
+                <button type="button" class="btn-close btn-close-white d-lg-none" data-bs-dismiss="offcanvas" data-bs-target="#admin-menu" aria-label="Đóng menu"></button>
+            </div>
+            <nav class="admin-nav" aria-label="Điều hướng quản trị">
+                <p class="admin-nav-label">QUẢN LÝ</p>
+                @foreach (var link in links)
+                {
+                    <a class="admin-nav-link @(controller == link.Name ? "selected" : null)" aria-current="@(controller == link.Name ? "page" : null)"
+                       asp-area="Admin" asp-controller="@link.Name" asp-action="Index">
+                        <partial name="_Icon" model="@link.Icon" />
+                        @link.Label
+                    </a>
+                }
+            </nav>
+            <div class="admin-sidebar-bottom">
+                <a class="admin-nav-link" asp-area="" asp-controller="Home" asp-action="Index">
+                    <partial name="_Icon" model='@("arrow")' /> Về trang chủ
+                </a>
+            </div>
+        </aside>
+        <div class="admin-main">
+            <header class="admin-header">
+                <div class="d-flex align-items-center gap-3">
+                    <button class="btn menu-button d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#admin-menu" aria-controls="admin-menu" aria-label="Mở menu quản trị">☰</button>
+                    <span class="admin-crumb">Quản trị <span aria-hidden="true">/</span> @ViewData["Title"]</span>
+                </div>
+                <div class="dropdown">
+                    <button class="btn admin-account dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <span class="admin-avatar"><partial name="_Icon" model='@("user")' /></span><span class="admin-account-name d-none d-sm-inline">@User.Identity?.Name</span>
+                        <span class="visually-hidden d-sm-none">Tài khoản</span>
+                    </button>
+                    <div class="dropdown-menu dropdown-menu-end">
+                        <a class="dropdown-item" asp-area="" asp-controller="Account" asp-action="Profile">Hồ sơ cá nhân</a>
+                        <a class="dropdown-item" asp-area="" asp-controller="Account" asp-action="ChangePassword">Đổi mật khẩu</a>
+                        <form asp-area="" asp-controller="Account" asp-action="Logout" method="post" data-confirm="Bạn muốn đăng xuất khỏi trang quản trị?"><button class="dropdown-item" type="submit">Đăng xuất</button></form>
+                    </div>
+                </div>
+            </header>
+            <partial name="_Notifications" />
+            <main id="noi-dung" class="admin-content">@RenderBody()</main>
+        </div>
+    </div>
+    <partial name="_ConfirmDialog" />
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+
+

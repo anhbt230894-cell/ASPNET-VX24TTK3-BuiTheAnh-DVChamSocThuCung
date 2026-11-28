@@ -1,0 +1,31 @@
+@model BookingListVM
+@{
+    ViewData["Title"] = "Lịch của tôi";
+}
+<section class="site-wrap content-section">
+    <div class="page-heading">
+        <div><p class="eyebrow"><partial name="_Icon" model='@("calendar")' /> LỊCH HẸN</p><h1>Lịch của tôi</h1><p>Xem chi tiết và theo dõi trạng thái các lịch hẹn.</p></div>
+        <a class="btn btn-patie" asp-action="Create">+ Đặt lịch mới</a>
+    </div>
+    <partial name="_BookingFilter" model="Model" />
+    @if (Model.Orders.Items.Count == 0)
+    {
+        <div class="empty-state"><h2>Chưa có lịch hẹn phù hợp</h2><p>Chọn trạng thái khác hoặc đặt lịch mới.</p></div>
+    }
+    else
+    {
+        <div class="table-panel table-responsive" tabindex="0" role="region" aria-label="Lịch hẹn của tôi">
+            <table class="table align-middle">
+                <thead><tr><th scope="col">Mã đơn</th><th scope="col">Thú cưng</th><th scope="col">Giờ hẹn</th><th scope="col">Tổng tiền</th><th scope="col">Trạng thái</th><th scope="col"><span class="visually-hidden">Thao tác</span></th></tr></thead>
+                <tbody>
+                    @foreach (var order in Model.Orders.Items)
+                    {
+                        <tr><th scope="row">#@order.Id</th><td>@order.Pet</td><td>@BookingTime.Display(order.Appointment)</td><td>@UiText.Money(order.Total)</td><td><partial name="_BookingStatus" model="order.Status" /></td><td><a class="btn btn-soft btn-sm text-nowrap" asp-action="Details" asp-route-id="@order.Id">Chi tiết</a></td></tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+        <partial name="_Pagination" model="Model.Orders.Pagination" />
+    }
+</section>
+

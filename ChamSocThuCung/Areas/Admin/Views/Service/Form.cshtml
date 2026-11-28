@@ -1,0 +1,32 @@
+@model ServiceEditVM
+<div class="form-shell admin-form">
+    <a class="back-link" asp-action="Index">← Danh sách dịch vụ</a>
+    <h1>@ViewData["Title"]</h1>
+    <form asp-action="@ViewContext.RouteData.Values["action"]" asp-route-id="@ViewContext.RouteData.Values["id"]" method="post" enctype="multipart/form-data" class="panel form-stack" novalidate data-confirm="Bạn muốn lưu thông tin dịch vụ này?">
+        <div><label asp-for="Name" class="form-label"></label><input asp-for="Name" class="form-control" /><span asp-validation-for="Name"></span></div>
+        <div>
+            <label asp-for="Category" class="form-label"></label>
+            <select asp-for="Category" class="form-select">
+                <option value="">Chọn loại dịch vụ</option>
+                @foreach (var category in CatalogOptions.Categories)
+                {
+                    <option value="@category">@category</option>
+                }
+            </select>
+            <span asp-validation-for="Category"></span>
+        </div>
+        <div><label asp-for="Description" class="form-label"></label><textarea asp-for="Description" class="form-control" rows="3"></textarea><span asp-validation-for="Description"></span></div>
+        <div class="form-columns">
+            <div><label asp-for="Price" class="form-label"></label><input asp-for="Price" type="text" inputmode="numeric" class="form-control" /><span asp-validation-for="Price"></span></div>
+            <div><label asp-for="Duration" class="form-label"></label><input asp-for="Duration" class="form-control" min="1" /><span asp-validation-for="Duration"></span></div>
+        </div>
+        <div>
+            <label asp-for="ImageFile" class="form-label"></label>
+            <input asp-for="ImageFile" type="file" accept="image/jpeg,image/png,image/webp" class="form-control" data-image-picker aria-describedby="image-help" />
+            <span asp-validation-for="ImageFile"></span>
+            <p id="image-help" class="form-text">Chọn ảnh JPG, PNG hoặc WebP, tối đa 5 MB. Khi sửa, không chọn ảnh mới sẽ giữ nguyên ảnh hiện tại.</p>
+            <img class="service-upload-preview" data-image-preview src="@(string.IsNullOrWhiteSpace(Model.Image) ? "" : Url.Content(Model.Image.StartsWith("/images/", StringComparison.Ordinal) ? "~" + Model.Image : Model.Image))" hidden="@(string.IsNullOrWhiteSpace(Model.Image))" alt="Ảnh dịch vụ xem trước" />
+        </div>
+        <button class="btn btn-patie align-self-start" type="submit">Lưu dịch vụ</button>
+    </form>
+</div>
